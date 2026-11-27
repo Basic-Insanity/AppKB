@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-11-27T19:47:12.852884+00:00",
-  "generatedAt": "2026-11-27T19:47:12.852898+00:00",
+  "lastUpdated": "2026-11-27T20:04:39.089644+00:00",
+  "generatedAt": "2026-11-27T20:04:39.089655+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
     "appMetadata": true,
     "groupRecommendations": true
   },
-  "applicationCount": 219,
+  "applicationCount": 218,
   "applications": [
     {
       "displayName": "7-Zip",
@@ -8607,33 +8607,10 @@
       "id": "c8d00f8d-ae6b-4439-8cea-2f5e86838c26"
     },
     {
-      "displayName": "rapid7",
-      "intuneDisplayName": "rapid7",
-      "sourceAppName": "rapid7",
-      "publisher": "Rapid7, Inc.",
-      "category": "Security app",
-      "installationType": "required",
-      "entraGroups": [],
-      "targetGroups": [],
-      "visibleToOnboarding": true,
-      "requiresLicenseApproval": false,
-      "isPrerequisite": false,
-      "coreAppDependency": null,
-      "excludeFromJSM": false,
-      "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
-      },
-      "assignments": null
-    },
-    {
       "displayName": "Rapid7 Insight Agent",
-      "intuneDisplayName": "Rapid7 Insight Agent",
+      "intuneDisplayName": "Rapid7",
       "sourceAppName": "Rapid7 Insight Agent",
-      "publisher": "Rapid7, Inc.",
+      "publisher": "Rapid7",
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
@@ -8644,13 +8621,64 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files\\Rapid7\\Insight Agent",
+            "FileOrFolderName": "ir_agent.exe",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files\\\\Rapid7\\\\Insight Agent\"; fileOrFolderName=\"ir_agent.exe\"; check32BitOn64System=false; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files\\Rapid7\\Insight Agent",
+            "fileOrFolderName": "ir_agent.exe",
+            "check32BitOn64System": false,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "2bb48b9a-fa2e-4897-b200-007da7fff2b8",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM App Rapid7 exclusion"
+        },
+        {
+          "target": "group",
+          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy HO All Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "547793e8-85a8-45a0-b6ff-98f824712c9e",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "STS-GroupTag"
+        }
+      ],
+      "bundleParent": "Rapid7",
+      "id": "02b7a1ab-1ac3-4601-ab65-ebf8c03fd767"
     },
     {
       "displayName": "realvnc viewer",
