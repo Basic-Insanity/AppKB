@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "groups": {
+    "MEM GT SMCD": "Signet Monitoring Center (Dallas SMC)",
+    "MEM GT VJC3": "C3",
+    "MEM GT C3S": "Customer Care Supervisor and up",
+    "MEM GT ALPHA": "Corporate Testing",
+    "MEM GT SSI": "Signet Services Illinois",
+    "MEM GT CAN": "Corporate in Canada DC",
+    "MEM GT Canada": "Corporate in Canada DC",
+    "MEM GT ECORP": "Executive",
+    "MEM GT DCRTL": "Critical DC",
+    "MEM GT SDD": "Diamonds Direct",
+    "MEM GT DIRM": "Diamond Room",
+    "MEM GT PRCH": "Purchasing / Sourcing",
+    "MEM GT SMA": "SMA / Repair Shop",
+    "MEM GT ACCT": "Accounting",
+    "MEM GT R2NT": "R2Net",
+    "MEM GT LEGL": "Legal",
+    "MEM GT SST": "Signet Services Tennessee",
+    "MEM GT SSW": "Signet Services Washington",
+    "MEM GT HRES": "HR",
+    "MEM GT MRCH": "Merchandising and Planning",
+    "MEM GT DIGI": "Digital",
+    "MEM GT MKTG": "Marketing",
+    "MEM GT OPAD": "Operations Administration",
+    "MEM GT IT": "IT",
+    "MEM GT LDCORP": "Learning and Development",
+    "MEM GT CORP": "General Corporate",
+    "MEM GT DCORP": "Akron DC"
+  }
+}
