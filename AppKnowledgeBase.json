@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-02T16:04:50.292798+00:00",
-  "generatedAt": "2026-12-02T16:04:50.292810+00:00",
+  "lastUpdated": "2026-12-02T16:31:55.986256+00:00",
+  "generatedAt": "2026-12-02T16:31:55.986271+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
@@ -1855,14 +1855,40 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "ProductCode",
+            "ProductCode": "B709B962-53AA-446A-A733-95D1A6C5DE50",
+            "ProductVersionOperator": "notConfigured",
+            "ProductVersion": null
+          }
+        ],
+        "rule": "win32LobAppProductCodeRule: productCode=\"B709B962-53AA-446A-A733-95D1A6C5DE50\"; productVersionOperator=\"notConfigured\"; productVersion=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppProductCodeRule",
+            "ruleType": "detection",
+            "productCode": "B709B962-53AA-446A-A733-95D1A6C5DE50",
+            "productVersionOperator": "notConfigured",
+            "productVersion": null
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Camtasia 2018; Camtasia 2019; Camtasia 2021; Camtasia 2022"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "73ca26a9-1598-4190-8a87-44ec4ed6bb2f",
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT LDCORP Device"
+        }
+      ],
+      "bundleParent": "Camtasia 2018; Camtasia 2019; Camtasia 2021; Camtasia 2022",
+      "id": "48d565cb-d772-4ff3-8567-6406598d05f4"
     },
     {
       "displayName": "Camtasia 2018",
@@ -4629,14 +4655,118 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files (x86)\\Genesys",
+            "FileOrFolderName": "GenesysCloudBackgroundAssistant",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files (x86)\\\\Genesys\"; fileOrFolderName=\"GenesysCloudBackgroundAssistant\"; check32BitOn64System=false; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files (x86)\\Genesys",
+            "fileOrFolderName": "GenesysCloudBackgroundAssistant",
+            "check32BitOn64System": false,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Genesys Background Assistant 1.6.414; Genesys Cloud; Genesys Cloud 2.40.811; Genesys Cloud Windows 2.47.870; Genesys Repair Step 1; Genesys Repair Step 2"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "1c237825-cc6c-4044-b219-3a4258429e82",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM APP Genesys Background Assistant 1.6.414"
+        },
+        {
+          "target": "group",
+          "groupId": "130f31a1-fe3f-462c-9205-f6e257f479cd",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT C3S Device"
+        },
+        {
+          "target": "group",
+          "groupId": "130f31a1-fe3f-462c-9205-f6e257f479cd",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT C3S Device"
+        },
+        {
+          "target": "group",
+          "groupId": "ebfc0994-5b51-4ed1-adcb-8698a8afed32",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "C3 Users"
+        },
+        {
+          "target": "group",
+          "groupId": "ebfc0994-5b51-4ed1-adcb-8698a8afed32",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "C3 Users"
+        },
+        {
+          "target": "group",
+          "groupId": "f81448a3-ff23-4857-b627-af93860e8368",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT VJC3 Device"
+        },
+        {
+          "target": "group",
+          "groupId": "f81448a3-ff23-4857-b627-af93860e8368",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT VJC3 Device"
+        },
+        {
+          "target": "group",
+          "groupId": "cc4c0396-ef40-4f22-8f27-30fd54d4c709",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT VJC Device"
+        },
+        {
+          "target": "group",
+          "groupId": "cc4c0396-ef40-4f22-8f27-30fd54d4c709",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT VJC Device"
+        }
+      ],
+      "bundleParent": "Genesys Background Assistant 1.6.414; Genesys Cloud; Genesys Cloud 2.40.811; Genesys Cloud Windows 2.47.870; Genesys Repair Step 1; Genesys Repair Step 2",
+      "id": "cb8c942b-2d10-41c5-871a-6c1d1f740378"
     },
     {
       "displayName": "GenesysCloud",
@@ -4653,14 +4783,91 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "Registry",
+            "KeyPath": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Signet\\Genesys",
+            "ValueName": "Version",
+            "OperationType": "string",
+            "Operator": "equal",
+            "ComparisonValue": "2.49.903",
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppRegistryRule: check32BitOn64System=false; keyPath=\"HKEY_LOCAL_MACHINE\\\\SOFTWARE\\\\Signet\\\\Genesys\"; valueName=\"Version\"; operationType=\"string\"; operator=\"equal\"; comparisonValue=\"2.49.903\"",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppRegistryRule",
+            "ruleType": "detection",
+            "check32BitOn64System": false,
+            "keyPath": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Signet\\Genesys",
+            "valueName": "Version",
+            "operationType": "string",
+            "operator": "equal",
+            "comparisonValue": "2.49.903"
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Genesys Cloud; Genesys Cloud 2.40.811; Genesys Cloud Windows 2.47.870"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "57194522-a662-40aa-9991-744c166d10a3",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM AutoPilot New VJC3 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "57194522-a662-40aa-9991-744c166d10a3",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM AutoPilot New VJC3 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "130f31a1-fe3f-462c-9205-f6e257f479cd",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT C3S Device"
+        },
+        {
+          "target": "group",
+          "groupId": "130f31a1-fe3f-462c-9205-f6e257f479cd",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT C3S Device"
+        },
+        {
+          "target": "group",
+          "groupId": "0ef14eef-033c-4de3-ba6b-29c152f6f846",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "PEG AutoPilot VJC3 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "0ef14eef-033c-4de3-ba6b-29c152f6f846",
+          "intent": "uninstall",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "PEG AutoPilot VJC3 Devices"
+        }
+      ],
+      "bundleParent": "Genesys Cloud; Genesys Cloud 2.40.811; Genesys Cloud Windows 2.47.870",
+      "id": "e5ae112e-f76b-4a2c-8e66-15558b93a862"
     },
     {
       "displayName": "Genetec Security Center",
@@ -5104,14 +5311,136 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files\\GrafanaLabs\\Alloy\\",
+            "FileOrFolderName": "config.alloy",
+            "OperationType": "modifiedDate",
+            "Operator": "greaterThanOrEqual",
+            "ComparisonValue": "2026-01-29T05:00:00.000Z",
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files\\\\GrafanaLabs\\\\Alloy\\\\\"; fileOrFolderName=\"config.alloy\"; check32BitOn64System=false; operationType=\"modifiedDate\"; operator=\"greaterThanOrEqual\"; comparisonValue=\"2026-01-29T05:00:00.000Z\"",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files\\GrafanaLabs\\Alloy\\",
+            "fileOrFolderName": "config.alloy",
+            "check32BitOn64System": false,
+            "operationType": "modifiedDate",
+            "operator": "greaterThanOrEqual",
+            "comparisonValue": "2026-01-29T05:00:00.000Z"
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Grafana Corporate Installer; Grafana_Alloy Update - Pilot"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "a45bffc6-b2e8-4213-a680-18c6c4700cd3",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM CSD PM Lab Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "01903f73-2487-458c-925e-f8a4545521b3",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "Grafana Test"
+        },
+        {
+          "target": "group",
+          "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Test HO App Deployments"
+        },
+        {
+          "target": "group",
+          "groupId": "8e9899c9-4091-4e93-a96f-4c406426d9bc",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy DC Critical Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "c56f96be-cc22-4e05-8a28-221ac93ad3db",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "CSD - DC WORKSTATION-2 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "3f885c20-e926-4b9f-b6cf-87e6d673fc41",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "CSD - DC CRSL Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "968a8839-296b-43ed-8b66-e5208aed875b",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT DCORP Device"
+        },
+        {
+          "target": "group",
+          "groupId": "defda978-b31a-4b53-aecf-ec478d95948b",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "CSD - DC WORKSTATION-1 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "e6e211ba-3927-4496-86c9-69a7601bd31d",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "CSD - DC WORKSTATION 3 Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "5c533389-5f1d-4c68-9cc8-833fc3063abb",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT SMA Device"
+        },
+        {
+          "target": "group",
+          "groupId": "03a51d52-9a3f-4e83-b14c-fe0088a94e61",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "CSD - SMA and SJIL Devices"
+        }
+      ],
+      "bundleParent": "Grafana Corporate Installer; Grafana_Alloy Update - Pilot",
+      "id": "b8a6007d-450d-458a-900d-da4d6122b3b0"
     },
     {
       "displayName": "Greenshot",
@@ -7089,14 +7418,25 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
+        "status": "Platform-managed detection",
+        "method": "platform_managed",
         "rules": [],
-        "rule": "",
+        "rule": "PlatformManaged: Provider=\"Office products\"; Identity=[\"o365ProPlusRetail\"]",
         "sourceRules": []
       },
-      "assignments": null,
-      "bundleParent": "Microsoft 365 32bit; Microsoft 365 64bit; Microsoft 365 Copilot; Microsoft 365 Dell HomePrem; Microsoft 365 Project; Microsoft 365 Visio"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "fb005495-5b2d-45e0-a3e7-a8193b36a4c6",
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM 365 32bit (Manual Exclusion)"
+        }
+      ],
+      "bundleParent": "Microsoft 365 32bit; Microsoft 365 64bit; Microsoft 365 Copilot; Microsoft 365 Dell HomePrem; Microsoft 365 Project; Microsoft 365 Visio",
+      "id": "7f3c58d4-560d-4efc-958d-050f60351361"
     },
     {
       "displayName": "Microsoft Build of OpenJDK with Hotspot 17.0.7+7 (x64)",
@@ -7847,14 +8187,55 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files (x86)\\NinjaOne\\",
+            "FileOrFolderName": "NinjaRMMAgent.exe",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": true
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files (x86)\\\\NinjaOne\\\\\"; fileOrFolderName=\"NinjaRMMAgent.exe\"; check32BitOn64System=true; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files (x86)\\NinjaOne\\",
+            "fileOrFolderName": "NinjaRMMAgent.exe",
+            "check32BitOn64System": true,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "NinjaOne Agent; STS - NinjaOne Agent"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "547793e8-85a8-45a0-b6ff-98f824712c9e",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "STS-GroupTag"
+        },
+        {
+          "target": "group",
+          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy HO All Devices"
+        }
+      ],
+      "bundleParent": "NinjaOne Agent; STS - NinjaOne Agent",
+      "id": "0a19e016-5344-4598-9787-f1360c8dfce8"
     },
     {
       "displayName": "Notepad++",
@@ -11035,14 +11416,46 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files\\Tableau\\Tableau 2024.3\\bin",
+            "FileOrFolderName": "tableau.exe",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files\\\\Tableau\\\\Tableau 2024.3\\\\bin\"; fileOrFolderName=\"tableau.exe\"; check32BitOn64System=false; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files\\Tableau\\Tableau 2024.3\\bin",
+            "fileOrFolderName": "tableau.exe",
+            "check32BitOn64System": false,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Tableau 2024.3; Tableau Prep Builder 2025.3"
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "76d5eb2d-a182-4ac2-aa61-76ffd0127b30",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM App Tableau 2024.3"
+        }
+      ],
+      "bundleParent": "Tableau 2024.3; Tableau Prep Builder 2025.3",
+      "id": "0c785b26-5b8e-46d8-bd4f-056fa6249d5f"
     },
     {
       "displayName": "Tableau Prep Builder",
@@ -11635,14 +12048,55 @@
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE",
+            "FileOrFolderName": "devenv.exe",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\Common7\\\\IDE\"; fileOrFolderName=\"devenv.exe\"; check32BitOn64System=false; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE",
+            "fileOrFolderName": "devenv.exe",
+            "check32BitOn64System": false,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null,
-      "bundleParent": "Visual Studio 2026; Visual Studio Code; Visual Studio for Office 2010 Runtime"
+      "assignments": [
+        {
+          "target": "allLicensedUsers",
+          "groupId": null,
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": null
+        },
+        {
+          "target": "allDevices",
+          "groupId": null,
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": null
+        }
+      ],
+      "bundleParent": "Visual Studio 2026; Visual Studio Code; Visual Studio for Office 2010 Runtime",
+      "id": "b41bd788-6b17-4c0c-b260-9b8c560271c5"
     },
     {
       "displayName": "vixxolink.com",
