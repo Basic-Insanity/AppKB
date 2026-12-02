@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-02T15:16:13.250112+00:00",
-  "generatedAt": "2026-12-02T15:16:13.250129+00:00",
+  "lastUpdated": "2026-12-02T16:04:50.292798+00:00",
+  "generatedAt": "2026-12-02T16:04:50.292810+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
@@ -210,7 +210,13 @@
       "category": "Baseline",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -955,7 +961,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -1531,7 +1543,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT Canada Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -1614,7 +1632,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT Canada Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -1744,7 +1768,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT Canada Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -2146,7 +2176,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT DCRTL Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -2257,7 +2293,13 @@
       "category": "Baseline",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -2769,7 +2811,13 @@
       "category": "Other",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -3387,7 +3435,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -3504,7 +3558,13 @@
       "category": "Department Assigned",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -3582,7 +3642,23 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -3656,7 +3732,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -4099,7 +4181,23 @@
       "category": "Department Assigned",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -4761,7 +4859,23 @@
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT AUTOP",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT ALPHA",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -4952,7 +5066,38 @@
       "category": "Other",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy DC Critical Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT SMA Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM Deploy DC Critical Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT SMA Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -5186,7 +5331,13 @@
       "category": "Department Assigned",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -5242,7 +5393,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -5958,7 +6115,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6014,7 +6177,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6070,7 +6239,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6126,7 +6301,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6182,7 +6363,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6238,7 +6425,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6294,7 +6487,13 @@
       "category": "Baseline",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6409,7 +6608,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT KIOSK-SSPR",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -6796,7 +7001,88 @@
       "category": "Baseline",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT AUTOP",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT CORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT EXEC",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT HOTest Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT ALPHA",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJCtest Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -7254,7 +7540,33 @@
       "category": "Department Assigned",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT VJCtest Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -7370,7 +7682,33 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT VJCtest Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -7486,7 +7824,23 @@
       "category": "Baseline",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "POS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -8075,7 +8429,13 @@
       "category": "Other",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -8237,7 +8597,23 @@
       "category": "Other",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT CORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -8323,7 +8699,23 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT DCORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT CORP Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT C3S Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -8409,7 +8801,18 @@
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -8614,7 +9017,18 @@
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -9040,7 +9454,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy RMS Access Groups",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": true,
       "isPrerequisite": false,
@@ -9167,7 +9587,13 @@
       "category": "Department Assigned",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy Department Merch & MPI",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": true,
       "isPrerequisite": false,
@@ -9560,26 +9986,93 @@
     },
     {
       "displayName": "Sentinel Agent",
-      "intuneDisplayName": "Sentinel Agent",
+      "intuneDisplayName": "SentinelOne",
       "sourceAppName": "Sentinel Agent",
       "publisher": "Sentinel One",
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
       "coreAppDependency": null,
       "excludeFromJSM": false,
       "detection": {
-        "status": "Not tracked",
-        "method": "not_configured",
-        "rules": [],
-        "rule": "",
-        "sourceRules": []
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "FileSystem",
+            "Path": "C:\\Program Files\\",
+            "FileOrFolderName": "SentinelOne",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": null,
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppFileSystemRule: path=\"C:\\\\Program Files\\\\\"; fileOrFolderName=\"SentinelOne\"; check32BitOn64System=false; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=null",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppFileSystemRule",
+            "ruleType": "detection",
+            "path": "C:\\Program Files\\",
+            "fileOrFolderName": "SentinelOne",
+            "check32BitOn64System": false,
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": null
+          }
+        ]
       },
-      "assignments": null
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "547793e8-85a8-45a0-b6ff-98f824712c9e",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "STS-GroupTag"
+        },
+        {
+          "target": "group",
+          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy HO All Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "a8c3d6fa-a4ab-4d9d-8a6e-6ce454b6a4d2",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM GT SMCD"
+        }
+      ],
+      "bundleParent": "SentinelOne",
+      "id": "45d7d46e-e7cf-4eb1-8776-08101b0f1eea"
     },
     {
       "displayName": "signage ordering website",
@@ -9839,7 +10332,13 @@
       "category": "Baseline",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": false,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10273,7 +10772,18 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT VJC3 Test",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT VJC3 Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10403,7 +10913,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "POS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10459,7 +10975,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "POS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10586,7 +11108,18 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT JBTest",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10843,7 +11376,18 @@
       "category": "Department Assigned",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM GT SSI Device",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT SST Device",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10939,7 +11483,18 @@
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -10994,7 +11549,13 @@
       "category": "Other",
       "installationType": "available",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "POS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
@@ -11951,7 +12512,23 @@
       "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
-      "targetGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "STS-GroupTag",
+          "intent": "required",
+          "type": "device"
+        },
+        {
+          "name": "MEM GT SMCD",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
       "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
