@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03T16:22:00Z",
+  "tips": [
+    {
+      "title": "Know Your Power Button",
+      "description": "Understanding your power button is essential. A quick tap gracefully shuts down your system, closes apps properly, saves your work, and completes updates correctly - keeping your device healthy. A long press (5-10 seconds) forces an immediate shutdown and can interrupt updates, potentially leaving files or apps in a bad state and increasing the chance of corruption.",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/power-button.png",
+      "imageAlt": "Power button guide showing quick tap for graceful shutdown vs long press for hard power off",
+      "imageMaxWidth": 650,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Know Your Privacy",
+      "description": "Your privacy settings control what information your computer shares and with whom. Take time to review privacy settings regularly, disable tracking features you don't need, and understand what data is being collected. Being privacy-conscious helps protect your personal information and can improve your device's performance.",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/privacy.png",
+      "imageAlt": "Privacy settings guide for Windows",
+      "imageMaxWidth": 650,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Proper System Shutdown",
+      "description": "Shutting down your computer properly ensures all running processes complete gracefully. This allows Windows to save settings, close applications cleanly, and prepare your system for the next startup. Always use the proper shutdown procedure rather than forcing a power off when possible.",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/shutdown.webp",
+      "imageAlt": "Animated demonstration of proper Windows shutdown process",
+      "imageMaxWidth": 650,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Secure Your Connection with VPN",
+      "description": "A Virtual Private Network (VPN) encrypts your internet connection, protecting your data from being intercepted on public networks. Using a VPN when connecting to public WiFi adds an extra layer of security for sensitive information like passwords and financial data.",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/vpn.png",
+      "imageAlt": "VPN security and connection guide",
+      "imageMaxWidth": 650,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Windows Updates Are Important",
+      "description": "Windows Updates aren't just about new features - they're crucial security patches that protect your computer from vulnerabilities. Install updates as they become available to keep your system secure and stable. Updates may require a restart, so plan accordingly.",
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageMaxWidth": 350,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Restart Your Computer Regularly",
+      "description": "Restarting your computer clears memory, refreshes system resources, and helps maintain optimal performance. Regular restarts can prevent slowdowns, resolve minor glitches, and ensure updates that require restarts are properly installed. Aim to restart at least weekly.",
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageMaxWidth": 350,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Back Up Your Data",
+      "description": "Regular backups protect your important files from loss due to hardware failure, malware, or accidental deletion. Use cloud storage, external drives, or automated backup solutions to keep your data safe. Don't wait until it's too late - start backing up today.",
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageMaxWidth": 350,
+      "imageMaxHeight": 350
+    },
+    {
+      "title": "Keep Your Passwords Strong",
+      "description": "Strong passwords contain a mix of uppercase, lowercase, numbers, and special characters. Avoid using personal information or dictionary words. Use unique passwords for different accounts, and consider using a password manager to keep track of them securely.",
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageMaxWidth": 350,
+      "imageMaxHeight": 350
+    }
+  ]
+}
