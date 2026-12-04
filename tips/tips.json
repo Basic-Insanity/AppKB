@@ -1,7 +1,15 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-03T16:22:00Z",
+  "lastUpdated": "2026-12-04T10:50:00Z",
   "tips": [
+    {
+      "title": "Restart Smarter: A Weekly Refresh Guide",
+      "description": "Restarting your computer regularly isn't just for troubleshooting - it's a maintenance habit. Regular restarts refresh system resources, clear memory, resolve minor glitches, and ensure security updates are properly installed. Make it a weekly routine for optimal performance. Your computer runs on RAM, not caffeine!",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/Restart.png",
+      "imageAlt": "Restart Smarter guide showing benefits and best practices",
+      "imageMaxWidth": 650,
+      "imageMaxHeight": 350
+    },
     {
       "title": "Know Your Power Button",
       "description": "Understanding your power button is essential. A quick tap gracefully shuts down your system, closes apps properly, saves your work, and completes updates correctly - keeping your device healthy. A long press (5-10 seconds) forces an immediate shutdown and can interrupt updates, potentially leaving files or apps in a bad state and increasing the chance of corruption.",
