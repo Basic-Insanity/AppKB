@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-04T15:29:07.512005+00:00",
-  "generatedAt": "2026-12-04T15:29:07.512021+00:00",
+  "lastUpdated": "2026-12-07T17:00:12.616880+00:00",
+  "generatedAt": "2026-12-07T17:00:12.616898+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
@@ -90,26 +90,7 @@
           }
         ]
       },
-      "assignments": [
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        }
-      ],
+      "assignments": [],
       "bundleParent": "7-Zip (x64)",
       "id": "196d3e53-4bc1-4e11-87a1-03c091b42014"
     },
@@ -230,24 +211,6 @@
         "sourceRules": []
       },
       "assignments": [
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
         {
           "target": "group",
           "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
@@ -827,26 +790,7 @@
           }
         ]
       },
-      "assignments": [
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        }
-      ],
+      "assignments": [],
       "bundleParent": "Alteryx + Supported Database Drivers",
       "id": "e07783a2-0dff-4cf5-a183-f5daccb40f15"
     },
@@ -2362,30 +2306,12 @@
       "assignments": [
         {
           "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
           "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
           "intent": "available",
           "excluded": false,
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         },
         {
           "target": "group",
@@ -2632,24 +2558,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": null
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
         }
       ],
       "bundleParent": "Company Portal",
@@ -2919,15 +2827,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
         }
       ],
       "bundleParent": "Globes - Solar Credit Repair",
@@ -3851,30 +3750,12 @@
       "assignments": [
         {
           "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
           "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
           "intent": "available",
           "excluded": false,
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         }
       ],
       "bundleParent": "Eclipse Temurin JDK with Hotspot 17.0.7+7 (x64)",
@@ -4176,26 +4057,7 @@
           }
         ]
       },
-      "assignments": [
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        }
-      ],
+      "assignments": [],
       "bundleParent": "FileZilla (x64)",
       "id": "26aaa3ad-4fb1-46cc-bbce-ac75b0446f45"
     },
@@ -4266,24 +4128,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM GT VJC3 Test"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         },
         {
           "target": "group",
@@ -5128,15 +4972,6 @@
         },
         {
           "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
           "groupId": "3cced282-c134-4010-b99f-fc67436110a7",
           "intent": "required",
           "excluded": false,
@@ -5179,15 +5014,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM AutoPilot New VJC3 Devices"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         },
         {
           "target": "group",
@@ -7472,24 +7298,6 @@
         ]
       },
       "assignments": [
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
         {
           "target": "group",
           "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
@@ -9937,24 +9745,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": null
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         }
       ],
       "bundleParent": "RMS Repair",
@@ -10073,24 +9863,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
         }
       ],
       "bundleParent": "**Sap Addins",
@@ -10167,24 +9939,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
         },
         {
           "target": "group",
@@ -10765,24 +10519,6 @@
         },
         {
           "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
           "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
           "intent": "required",
           "excluded": false,
@@ -11017,15 +10753,6 @@
         },
         {
           "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
           "groupId": "896af198-ea55-4335-ad23-a8cefc1c15fd",
           "intent": "required",
           "excluded": false,
@@ -11050,15 +10777,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "Intune_STS_iOS_Jared"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         },
         {
           "target": "group",
@@ -11563,24 +11281,6 @@
           "filterType": "none",
           "filterId": null,
           "groupName": "STS-GroupTag"
-        },
-        {
-          "target": "group",
-          "groupId": "07cd8e7f-1b2f-4b6f-aaf5-b1583777a18e",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users**"
-        },
-        {
-          "target": "group",
-          "groupId": "8847f174-c2cf-4579-add4-61a06489918f",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "Intune Corporate Users Override**"
         }
       ],
       "bundleParent": "Teams",
