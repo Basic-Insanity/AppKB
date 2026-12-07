@@ -29,7 +29,7 @@
     {
       "title": "Proper System Shutdown",
       "description": "Shutting down your computer properly ensures all running processes complete gracefully. This allows Windows to save settings, close applications cleanly, and prepare your system for the next startup. Always use the proper shutdown procedure rather than forcing a power off when possible.",
-      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/shutdown.webp",
+      "imageUrl": "https://raw.githubusercontent.com/Basic-Insanity/AppKB/main/tips/images/shutdown.gif",
       "imageAlt": "Animated demonstration of proper Windows shutdown process",
       "imageMaxWidth": 650,
       "imageMaxHeight": 350
