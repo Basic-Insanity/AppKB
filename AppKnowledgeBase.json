@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-07T17:13:01.093845+00:00",
-  "generatedAt": "2026-12-07T17:13:01.093861+00:00",
+  "lastUpdated": "2026-12-09T14:48:28.929078+00:00",
+  "generatedAt": "2026-12-09T14:48:28.929089+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
     "appMetadata": true,
     "groupRecommendations": true
   },
-  "applicationCount": 217,
+  "applicationCount": 215,
   "applications": [
     {
       "displayName": "7-Zip",
@@ -6635,92 +6635,6 @@
       "id": "aab296f8-d34c-4e5f-91fe-414d3e4eb813"
     },
     {
-      "displayName": "jewels wifi",
-      "intuneDisplayName": "JEWELS Wifi",
-      "sourceAppName": "jewels wifi",
-      "publisher": "Signet jewelers",
-      "category": "Baseline",
-      "installationType": "available",
-      "entraGroups": [],
-      "targetGroups": [
-        {
-          "name": "MEM Deploy HO All Devices",
-          "intent": "required",
-          "type": "device"
-        }
-      ],
-      "visibleToOnboarding": false,
-      "requiresLicenseApproval": false,
-      "isPrerequisite": false,
-      "coreAppDependency": null,
-      "excludeFromJSM": false,
-      "detection": {
-        "status": "Configured rules",
-        "method": "intune_rules",
-        "rules": [
-          {
-            "Type": "PowerShellScript",
-            "EnforceSignatureCheck": false,
-            "RunAs32BitOn64System": null
-          }
-        ],
-        "rule": "win32LobAppPowerShellScriptRule: displayName=null; enforceSignatureCheck=false; runAs32Bit=false; runAsAccount=null; operationType=\"notConfigured\"; operator=\"notConfigured\"; comparisonValue=null; scriptContent=see script below",
-        "sourceRules": [
-          {
-            "@odata.type": "#microsoft.graph.win32LobAppPowerShellScriptRule",
-            "ruleType": "detection",
-            "displayName": null,
-            "enforceSignatureCheck": false,
-            "runAs32Bit": false,
-            "runAsAccount": null,
-            "operationType": "notConfigured",
-            "operator": "notConfigured",
-            "comparisonValue": null
-          }
-        ]
-      },
-      "assignments": [
-        {
-          "target": "group",
-          "groupId": "28f1e243-f836-4d6c-a673-6535e08b3012",
-          "intent": "required",
-          "excluded": false,
-          "filterType": "exclude",
-          "filterId": "e9fca52f-237f-4e25-abd4-a237d2b194ac",
-          "groupName": "MEM APP WIFI Pilot"
-        },
-        {
-          "target": "group",
-          "groupId": "6bdf592d-ede7-42fd-b1bb-f2abd2f55d31",
-          "intent": "required",
-          "excluded": true,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "MEM GT Canada Device"
-        },
-        {
-          "target": "group",
-          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
-          "intent": "required",
-          "excluded": false,
-          "filterType": "exclude",
-          "filterId": "e9fca52f-237f-4e25-abd4-a237d2b194ac",
-          "groupName": "MEM Deploy HO All Devices"
-        },
-        {
-          "target": "group",
-          "groupId": "b2f50118-4ca9-4a63-9032-b09fbc35451b",
-          "intent": "required",
-          "excluded": true,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "MEM GT DCRTL Device"
-        }
-      ],
-      "bundleParent": "JEWELS Wifi",
-      "id": "99fbdc3e-7b03-47ef-bac0-bb2d7672dc93"
-    },
-    {
       "displayName": "kay.com",
       "intuneDisplayName": "KAY.com",
       "sourceAppName": "kay.com",
@@ -7969,7 +7883,7 @@
       "intuneDisplayName": "NinjaOne Agent; STS - NinjaOne Agent",
       "sourceAppName": "NinjaOne",
       "publisher": "NinjaRMM LLC",
-      "category": "Baseline",
+      "category": "Security app",
       "installationType": "required",
       "entraGroups": [],
       "targetGroups": [
@@ -7989,7 +7903,7 @@
           "type": "device"
         }
       ],
-      "visibleToOnboarding": false,
+      "visibleToOnboarding": true,
       "requiresLicenseApproval": false,
       "isPrerequisite": false,
       "coreAppDependency": null,
@@ -10458,86 +10372,6 @@
       ],
       "bundleParent": "SIGnet",
       "id": "118e2a4c-535c-4256-81bd-dcf49d2b57d8"
-    },
-    {
-      "displayName": "signet font update",
-      "intuneDisplayName": "Signet Font Update",
-      "sourceAppName": "signet font update",
-      "publisher": "Signet",
-      "category": "Baseline",
-      "installationType": "available",
-      "entraGroups": [],
-      "targetGroups": [
-        {
-          "name": "MEM Deploy HO All Devices",
-          "intent": "required",
-          "type": "device"
-        }
-      ],
-      "visibleToOnboarding": false,
-      "requiresLicenseApproval": false,
-      "isPrerequisite": false,
-      "coreAppDependency": null,
-      "excludeFromJSM": false,
-      "detection": {
-        "status": "Configured rules",
-        "method": "intune_rules",
-        "rules": [
-          {
-            "Type": "Registry",
-            "KeyPath": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
-            "ValueName": "Figtree-Regular (TrueType)",
-            "OperationType": "exists",
-            "Operator": "notConfigured",
-            "ComparisonValue": "",
-            "Check32BitOn64System": false
-          }
-        ],
-        "rule": "win32LobAppRegistryRule: check32BitOn64System=false; keyPath=\"HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Fonts\"; valueName=\"Figtree-Regular (TrueType)\"; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=\"\"",
-        "sourceRules": [
-          {
-            "@odata.type": "#microsoft.graph.win32LobAppRegistryRule",
-            "ruleType": "detection",
-            "check32BitOn64System": false,
-            "keyPath": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
-            "valueName": "Figtree-Regular (TrueType)",
-            "operationType": "exists",
-            "operator": "notConfigured",
-            "comparisonValue": ""
-          }
-        ]
-      },
-      "assignments": [
-        {
-          "target": "group",
-          "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
-          "intent": "available",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "MEM Test HO App Deployments"
-        },
-        {
-          "target": "group",
-          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
-          "intent": "required",
-          "excluded": false,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "MEM Deploy HO All Devices"
-        },
-        {
-          "target": "group",
-          "groupId": "8e9899c9-4091-4e93-a96f-4c406426d9bc",
-          "intent": "required",
-          "excluded": true,
-          "filterType": "none",
-          "filterId": null,
-          "groupName": "MEM Deploy DC Critical Devices"
-        }
-      ],
-      "bundleParent": "Signet Font Update",
-      "id": "fa9d2b5c-7f91-4764-a516-6118c12a6935"
     },
     {
       "displayName": "signet shipping handheld",
