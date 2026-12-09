@@ -1,14 +1,14 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-09T14:48:28.929078+00:00",
-  "generatedAt": "2026-12-09T14:48:28.929089+00:00",
+  "lastUpdated": "2026-12-09T19:01:40.555310+00:00",
+  "generatedAt": "2026-12-09T19:01:40.555323+00:00",
   "sourceData": {
     "catalogIntelligence": true,
     "appDetectionTracking": true,
     "appMetadata": true,
     "groupRecommendations": true
   },
-  "applicationCount": 215,
+  "applicationCount": 216,
   "applications": [
     {
       "displayName": "7-Zip",
@@ -10372,6 +10372,86 @@
       ],
       "bundleParent": "SIGnet",
       "id": "118e2a4c-535c-4256-81bd-dcf49d2b57d8"
+    },
+    {
+      "displayName": "signet font update",
+      "intuneDisplayName": "Signet Font Update",
+      "sourceAppName": "signet font update",
+      "publisher": "Signet",
+      "category": "Baseline",
+      "installationType": "available",
+      "entraGroups": [],
+      "targetGroups": [
+        {
+          "name": "MEM Deploy HO All Devices",
+          "intent": "required",
+          "type": "device"
+        }
+      ],
+      "visibleToOnboarding": false,
+      "requiresLicenseApproval": false,
+      "isPrerequisite": false,
+      "coreAppDependency": null,
+      "excludeFromJSM": false,
+      "detection": {
+        "status": "Configured rules",
+        "method": "intune_rules",
+        "rules": [
+          {
+            "Type": "Registry",
+            "KeyPath": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+            "ValueName": "Figtree-Regular (TrueType)",
+            "OperationType": "exists",
+            "Operator": "notConfigured",
+            "ComparisonValue": "",
+            "Check32BitOn64System": false
+          }
+        ],
+        "rule": "win32LobAppRegistryRule: check32BitOn64System=false; keyPath=\"HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Fonts\"; valueName=\"Figtree-Regular (TrueType)\"; operationType=\"exists\"; operator=\"notConfigured\"; comparisonValue=\"\"",
+        "sourceRules": [
+          {
+            "@odata.type": "#microsoft.graph.win32LobAppRegistryRule",
+            "ruleType": "detection",
+            "check32BitOn64System": false,
+            "keyPath": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts",
+            "valueName": "Figtree-Regular (TrueType)",
+            "operationType": "exists",
+            "operator": "notConfigured",
+            "comparisonValue": ""
+          }
+        ]
+      },
+      "assignments": [
+        {
+          "target": "group",
+          "groupId": "c036fed9-0508-4474-8b24-4cac8175d5b4",
+          "intent": "available",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Test HO App Deployments"
+        },
+        {
+          "target": "group",
+          "groupId": "38054149-9a9d-4da3-be5e-0407ca6984c7",
+          "intent": "required",
+          "excluded": false,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy HO All Devices"
+        },
+        {
+          "target": "group",
+          "groupId": "8e9899c9-4091-4e93-a96f-4c406426d9bc",
+          "intent": "required",
+          "excluded": true,
+          "filterType": "none",
+          "filterId": null,
+          "groupName": "MEM Deploy DC Critical Devices"
+        }
+      ],
+      "bundleParent": "Signet Font Update",
+      "id": "fa9d2b5c-7f91-4764-a516-6118c12a6935"
     },
     {
       "displayName": "signet shipping handheld",
